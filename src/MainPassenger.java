@@ -1,6 +1,6 @@
 public class MainPassenger{
     public static void main(String[] args){
-        System.out.println("  ===== PASSENGER LIST ===== ");
+        System.out.println("  ====== PASSENGER LIST ====== ");
 
         // Create a new Passenger List
         PassengerList passengerFly = new PassengerList();
