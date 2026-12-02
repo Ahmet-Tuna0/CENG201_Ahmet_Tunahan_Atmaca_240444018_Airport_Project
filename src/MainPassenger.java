@@ -6,10 +6,10 @@ public class MainPassenger{
         PassengerList passengerFly = new PassengerList();
 
         // Add 5 passeneger in a Passenger List
-        passengerFly.addPassenger(new Passenger(100  , "Tunahan ", "THK1234  ", "Bussines ", 3));
+        passengerFly.addPassenger(new Passenger(100  , "Tunahan ", "THK1234  ", "Business ", 3));
         passengerFly.addPassenger(new Passenger(101  , "Ali Berk", "THK1234  ", "Economy  ", 2));
         passengerFly.addPassenger(new Passenger(102  , "Eren    ", "THK1234  ", "First    ", 1));
-        passengerFly.addPassenger(new Passenger(104  , "Elif    ", "THK1234  ", "Bussines ", 4));
+        passengerFly.addPassenger(new Passenger(104  , "Elif    ", "THK1234  ", "Business ", 4));
         passengerFly.addPassenger(new Passenger(105  , "Eylül   ", "THK1234  ", "First    ", 3));
 
         System.out.println("\n Initial Passenger List : ");
