@@ -59,6 +59,7 @@ public class PassengerList {
     public void printList(){
         if(head == null){
             System.out.println("Passenger list is empty !! ");
+            return;
         }
 
         System.out.println(" --------- Passenger List ---------");
