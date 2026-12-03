@@ -1,4 +1,4 @@
-public class MainBoarding {
+public class MainQueue {
     public static void main(String[] args){
         System.out.println(" ===== BOARDING QUEUE =====");
         BoardingQueue boardingQueue = new BoardingQueue();
@@ -12,7 +12,7 @@ public class MainBoarding {
         boardingQueue.enqueue(new BoardingRequest(106,"THK1234", 1007L));
         boardingQueue.enqueue(new BoardingRequest(107,"THK1234", 1008L));
 
-        System.out.println("\n Inital Boarding Queue(8 Requests Added) : ");
+        System.out.println("\n Initial Boarding Queue(8 Requests Added) : ");
         boardingQueue.printQueue();
 
         System.out.println("\n 3 Boarding Requests (FIFO) : ");
